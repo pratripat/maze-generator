@@ -4,7 +4,7 @@ from grid import Grid
 screen = pygame.display.set_mode((600,600))
 pygame.display.set_caption('Maze Generator')
 
-rows = cols = 40
+rows = cols = 20
 res = screen.get_height()//rows
 
 def main():
